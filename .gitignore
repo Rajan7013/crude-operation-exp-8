@@ -1,0 +1,63 @@
+# ------------------------------
+# Dependency folders
+# ------------------------------
+backend/node_modules/
+frontend/frontend/node_modules/
+
+# ------------------------------
+# Build and cache outputs
+# ------------------------------
+frontend/frontend/dist/
+frontend/frontend/.angular/
+frontend/frontend/.cache/
+backend/coverage/
+frontend/frontend/coverage/
+
+# ------------------------------
+# Environment and secrets
+# ------------------------------
+backend/.env
+backend/.env.*
+frontend/frontend/.env
+frontend/frontend/.env.*
+
+# ------------------------------
+# Logs and debug files
+# ------------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------------------------------
+# OS / editor files
+# ------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ------------------------------
+# TypeScript / tooling artifacts
+# ------------------------------
+*.tsbuildinfo
+.eslintcache
+
+# ------------------------------
+# Local output artifacts
+# ------------------------------
+Output/
+
+# ------------------------------
+# Keep package-lock files tracked
+# (do NOT ignore package-lock.json)
+# ------------------------------
+
+# ------------------------------
+# Optional: nested Angular git repo
+# If Angular project was initialized with its own git repo,
+# do not include it inside parent repo.
+# ------------------------------
+frontend/frontend/.git/
